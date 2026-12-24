@@ -1,5 +1,6 @@
 {
   "name": "modern-web-app",
+  "license": "SEE LICENSE IN LICENSE",
   "version": "1.0.0",
   "description": "Modern web application with Express, TypeScript, EJS, Alpine.js and Tailwind CSS",
   "main": "app.js",
